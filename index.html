@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Golden Scissors Salon in Maninagar, Ahmedabad offers luxury hair, beauty, bridal, skincare, and grooming services for men and women. Book your appointment online.">
+  <title>Golden Scissors Salon | Luxury Salon Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Loading website">
+    <img class="loader-logo" src="assets/golden-scissors-logo.jpg" alt="Golden Scissors Salon logo">
+    <p>Preparing your luxury salon experience</p>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="Golden Scissors Salon home">
+        <img class="brand-logo" src="assets/golden-scissors-logo.jpg" alt="Golden Scissors Salon logo">
+        <span>
+          <strong>Golden Scissors</strong>
+          <small>Salon</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#team">Team</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme">
+        <span class="theme-icon">☾</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+
+        <p class="eyebrow">Premium unisex salon in Ahmedabad</p>
+        <h1>Style Meets Perfection</h1>
+        <p class="hero-copy">Hair artistry, grooming rituals, bridal beauty, and skin care delivered with the calm precision of a luxury salon.</p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-primary">Book Appointment</a>
+          <a href="#services" class="btn btn-ghost">Explore Services</a>
+        </div>
+      </div>
+      <div class="hero-panel reveal">
+        <span>Open Today</span>
+        <strong>10:00 AM - 9:00 PM</strong>
+        <p>Shop-FF/3, Vidita Avenue, Maninagar</p>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About us</p>
+        <h2>Golden Scissors Salon brings refined care to every detail.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image reveal" aria-label="Luxury salon interior"></div>
+        <div class="about-copy reveal">
+          <p>We are a premium salon for men and women, combining modern style, expert consultation, hygienic tools, and calm hospitality. Whether you need a sharp haircut, beard grooming, bridal makeup, hair spa, skincare treatment, or a complete grooming package, our artists help you leave feeling polished and confident.</p>
+          <div class="stats">
+            <article>
+              <strong>12+</strong>
+              <span>Beauty experts</span>
+            </article>
+            <article>
+              <strong>35+</strong>
+              <span>Salon services</span>
+            </article>
+            <article>
+              <strong>4.9</strong>
+              <span>Customer rating</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Signature services</p>
+        <h2>Everything from everyday grooming to once-in-a-lifetime glam.</h2>
+      </div>
+      <div class="service-tabs reveal" role="tablist" aria-label="Service categories">
+        <button class="tab-btn active" data-filter="all">All</button>
+        <button class="tab-btn" data-filter="men">Men</button>
+        <button class="tab-btn" data-filter="women">Women</button>
+        <button class="tab-btn" data-filter="premium">Premium</button>
+      </div>
+      <div class="service-grid" id="serviceGrid"></div>
+    </section>
+
+    <section class="pricing section" id="pricing">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Transparent pricing</p>
+        <h2>Choose a service or create your own pamper session.</h2>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card reveal">
+          <h3>Men Essentials</h3>
+          <p>Clean, sharp, daily grooming.</p>
+          <ul>
+            <li><span>Men Haircut</span><strong>₹299</strong></li>
+            <li><span>Beard Trim</span><strong>₹149</strong></li>
+            <li><span>Shaving</span><strong>₹199</strong></li>
+            <li><span>Head Massage</span><strong>₹399</strong></li>
+          </ul>
+          <a href="#booking" class="btn btn-secondary">Reserve Slot</a>
+        </article>
+        <article class="price-card featured reveal">
+          <div class="popular">Most loved</div>
+          <h3>Color & Care</h3>
+          <p>Gloss, repair, and richer texture.</p>
+          <ul>
+            <li><span>Hair Color</span><strong>₹799</strong></li>
+            <li><span>Hair Spa</span><strong>₹999</strong></li>
+            <li><span>Facial</span><strong>₹999</strong></li>
+            <li><span>Keratin Treatment</span><strong>₹3499</strong></li>
+          </ul>
+          <a href="#booking" class="btn btn-primary">Reserve Slot</a>
+        </article>
+        <article class="price-card reveal">
+          <h3>Women Luxe</h3>
+          <p>Beauty rituals for every occasion.</p>
+          <ul>
+            <li><span>Women Haircut</span><strong>₹599</strong></li>
+            <li><span>Hair Straightening</span><strong>₹2999</strong></li>
+            <li><span>Bridal Makeup</span><strong>₹7999</strong></li>
+            <li><span>Manicure & Pedicure</span><strong>₹1499</strong></li>
+          </ul>
+          <a href="#booking" class="btn btn-secondary">Reserve Slot</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Gallery</p>
+        <h2>Salon interiors, beauty finishes, and confident transformations.</h2>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item tall reveal"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80" alt="Elegant salon chair and mirror"></figure>
+        <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80" alt="Hair styling tools in a salon"></figure>
+        <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=900&q=80" alt="Professional makeup application"></figure>
+        <figure class="gallery-item wide reveal"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1000&q=80" alt="Barber grooming client beard"></figure>
+        <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=900&q=80" alt="Fresh styled hair"></figure>
+        <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=900&q=80" alt="Manicure nail care"></figure>
+      </div>
+    </section>
+
+    <section class="team section" id="team">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Our artists</p>
+        <h2>Meet the professionals behind your best look.</h2>
+      </div>
+      <div class="team-grid">
+        <article class="team-card reveal">
+          <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=700&q=80" alt="Senior stylist Riya Shah">
+          <div>
+            <h3>Riya Shah</h3>
+            <p>Senior Hair Stylist</p>
+            <span>9 years experience</span>
+          </div>
+        </article>
+        <article class="team-card reveal">
+          <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=80" alt="Grooming expert Arjun Mehta">
+          <div>
+            <h3>Arjun Mehta</h3>
+            <p>Barber & Grooming Expert</p>
+            <span>8 years experience</span>
+          </div>
+        </article>
+        <article class="team-card reveal">
+          <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=80" alt="Makeup artist Nisha Patel">
+          <div>
+            <h3>Nisha Patel</h3>
+            <p>Bridal Makeup Artist</p>
+            <span>10 years experience</span>
+          </div>
+        </article>
+        <article class="team-card reveal">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=80" alt="Skin therapist Kavya Desai">
+          <div>
+            <h3>Kavya Desai</h3>
+            <p>Skin & Spa Therapist</p>
+            <span>7 years experience</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Client love</p>
+        <h2>Reviews from guests who trust the Golden Scissors touch.</h2>
+      </div>
+      <div class="testimonial-shell reveal">
+        <button class="slider-btn" id="prevReview" aria-label="Previous review">‹</button>
+        <div class="review-card" id="reviewCard"></div>
+        <button class="slider-btn" id="nextReview" aria-label="Next review">›</button>
+      </div>
+      <div class="slider-dots" id="sliderDots" aria-label="Review slider dots"></div>
+    </section>
+
+    <section class="booking section" id="booking">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Appointment booking</p>
+        <h2>Reserve your chair in a few easy steps.</h2>
+      </div>
+
+      <!-- Payment badge -->
+      <div class="payment-badges reveal">
+        <span class="pay-badge">🔒 Secure Payment</span>
+        <span class="pay-badge">💳 UPI / Cards / Net Banking</span>
+        <span class="pay-badge">✅ Instant Confirmation</span>
+      </div>
+
+      <div class="booking-layout">
+        <form class="booking-form reveal" id="bookingForm">
+          <div class="form-row">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-row split">
+            <div>
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="service">Select Services</label>
+            <div class="service-picker">
+              <select id="service" name="service">
+                <option value="">Choose a service to add automatically</option>
+              </select>
+              <button type="button" class="btn btn-secondary" id="addServiceBtn">Add Service</button>
+            </div>
+            <div class="selected-services" id="selectedServices">
+              <p>No services added yet.</p>
+            </div>
+          </div>
+          <div class="form-row split">
+            <div>
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div>
+              <label for="time">Preferred Time</label>
+              <select id="time" name="time" required>
+                <option value="">Choose time</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>3:00 PM</option>
+                <option>4:00 PM</option>
+                <option>5:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="notes">Notes</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Tell us about your preferred stylist, occasion, or special requests."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <span>💳 Pay &amp; Confirm Booking</span>
+          </button>
+          <p class="pay-info-text">Secured by Razorpay · UPI, Cards, Net Banking, Wallets accepted</p>
+        </form>
+        <aside class="booking-summary reveal">
+          <h3>Your booking summary</h3>
+          <div id="liveSummary">
+            <p>Select a service, date, and time to preview your appointment.</p>
+          </div>
+          <div class="booking-note">
+            <strong>Need help?</strong>
+            <span>Call +91 8780821310 or use WhatsApp for a quick response.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="section-heading reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Helpful answers before your visit.</h2>
+      </div>
+      <div class="faq-list reveal">
+        <article class="faq-item">
+          <button class="faq-question">Do I need an appointment?<span>+</span></button>
+          <div class="faq-answer">Appointments are recommended for faster service, especially for hair color, bridal makeup, spa, and premium grooming packages.</div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question">Do you serve both men and women?<span>+</span></button>
+          <div class="faq-answer">Yes. Golden Scissors Salon is a premium unisex salon with dedicated services for men, women, and special occasions.</div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question">Can I book bridal or party makeup online?<span>+</span></button>
+          <div class="faq-answer">Yes. Choose Bridal Makeup or Party Makeup from the booking form and add your event details in the notes field.</div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question">What hygiene standards do you follow?<span>+</span></button>
+          <div class="faq-answer">We sanitize tools, refresh workstations between appointments, use clean towels, and follow professional product handling practices.</div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question">Is online payment secure?<span>+</span></button>
+          <div class="faq-answer">Yes. All payments are processed by Razorpay, a PCI-DSS compliant payment gateway trusted by lakhs of Indian businesses. Your card and UPI details are never stored on our servers.</div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question">What payment methods are accepted?<span>+</span></button>
+          <div class="faq-answer">We accept UPI (GPay, PhonePe, Paytm), all major credit and debit cards, net banking, and popular wallets — all through Razorpay's secure checkout.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Visit us</p>
+        <h2>Come in for a consultation or send us a message.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <h3>Golden Scissors Salon</h3>
+          <p><strong>Address:</strong> Shop-FF/3, Vidita Avenue, Nr. Pramukh Palace, Jayhind Char Rasta, Maninagar, Ahmedabad</p>
+          <p><strong>Phone:</strong> <a href="tel:+918780821310">+91 8780821310</a></p>
+          <p><strong>Email:</strong> <a href="mailto:goldenscissorssalon@gmail.com">goldenscissorssalon@gmail.com</a></p>
+          <p><strong>Instagram:</strong> <a href="https://www.instagram.com/GoldenSissorssalon" target="_blank" rel="noreferrer">@GoldenSissorssalon</a></p>
+          <div class="socials" aria-label="Social media links">
+            <a href="https://www.instagram.com/GoldenSissorssalon" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://wa.me/918780821310" target="_blank" rel="noreferrer">WhatsApp</a>
+            <a href="mailto:goldenscissorssalon@gmail.com">Email</a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <label for="contactName">Name</label>
+          <input type="text" id="contactName" placeholder="Your name" required>
+          <label for="contactEmail">Email or Phone</label>
+          <input type="text" id="contactEmail" placeholder="Where should we reply?" required>
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" rows="5" placeholder="How can we help?" required></textarea>
+          <button type="submit" class="btn btn-secondary">Send Message</button>
+        </form>
+
+        <!-- Google Maps embed — no API key required -->
+        <div class="map-placeholder reveal" role="region" aria-label="Google Maps location of Golden Scissors Salon">
+          <iframe
+            src="https://maps.google.com/maps?q=Vidita+Avenue,+Maninagar,+Ahmedabad,+Gujarat&output=embed&z=16"
+            width="100%"
+            height="100%"
+            style="border:0; border-radius: 8px; min-height: 360px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Golden Scissors Salon location on Google Maps">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h2>Golden Scissors Salon</h2>
+        <p>Luxury hair, grooming, beauty, and skincare experiences for men and women.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h3>Opening Hours</h3>
+        <p>Monday - Sunday</p>
+        <p>10:00 AM - 9:00 PM</p>
+      </div>
+      <form class="newsletter">
+        <h3>Newsletter</h3>
+        <label for="newsletterEmail">Get offers and beauty tips</label>
+        <div>
+          <input type="email" id="newsletterEmail" placeholder="Email address">
+          <button type="button">Join</button>
+        </div>
+      </form>
+    </div>
+    <p class="copyright">© 2026 Golden Scissors Salon. All rights reserved.</p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/918780821310" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">WA</a>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <div class="modal" id="successModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close booking confirmation">×</button>
+      <span class="modal-icon">✓</span>
+      <h2 id="modalTitle">Booking Confirmed</h2>
+      <p id="modalText">Your appointment has been saved.</p>
+      <a class="btn btn-secondary modal-whatsapp" id="modalWhatsapp" href="https://wa.me/918780821310" target="_blank" rel="noreferrer">Send Details on WhatsApp</a>
+      <button class="btn btn-primary" id="modalDone">Done</button>
+    </div>
+  </div>
+
+  <!-- Razorpay Checkout Script -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
